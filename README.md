@@ -131,6 +131,8 @@ recorre una lista con recursión, y `recomendacion_parcela/2` muestra el indeter
 | RF09 Estadísticas generales | Menú 6, `estadisticas.py` |
 | RF10 Consultar una parcela | Menú 7 |
 
-## Integrantes
+## Integrante
+Fernando Carrasco
 
-- (completar con los nombres del equipo)
+Modalidad: Trabajo individual.
+Curso: Lenguajes de Programación.
